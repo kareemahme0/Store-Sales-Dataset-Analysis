@@ -1,0 +1,11 @@
+-- Suggested Power BI measures (adjust table name to your imported table name, e.g. Orders)
+Total Sales = SUM(Orders[Sales])
+
+Distinct Orders = DISTINCTCOUNT(Orders[Order ID])
+
+Distinct Customers = DISTINCTCOUNT(Orders[Customer ID])
+
+Average Sales per Order = DIVIDE([Total Sales], [Distinct Orders])
+
+-- Do NOT add Profit / Margin / Quantity / Discount measures:
+-- those columns are not present in the supplied dataset.
